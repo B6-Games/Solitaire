@@ -1,92 +1,108 @@
-# 🕷️ Spider Solitaire: Overview, History, and Rules
+# Spider Solitaire — Rules, Strategy & Play Free Online
 
-## Overview
+**Spider Solitaire** is one of the most popular patience card games in the world, prized for its deep strategy and satisfying suit-building combos. In **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/), you can play **Spider One Suit**, **Spider Two Suits**, and **Spider Four Suits** free online 24/7 directly in your browser with no download or registration required.
 
-**Spider Solitaire** is one of the most popular solitaire (patience) card games in the world. It is a challenging single-player game that requires skill, strategy, and patience.  
-The game is typically played with **two standard 52-card decks** (104 cards total) and aims to build all eight suits in descending order from **King to Ace** within the tableau.
+Played with **two standard 52-card decks (104 cards)**, your goal is to assemble **eight complete descending sequences from King to Ace** of the same suit within the tableau.
 
-Spider Solitaire gained massive popularity when it was included in **Microsoft Windows** starting with *Windows 98 Plus!* and later bundled in *Windows XP*, introducing millions of players to its strategic depth.
+## Play Spider Solitaire Free Online
 
-## Links
-- Web:
-  - [Spider Solitaire One Suit](https://b6.games/solitaire/?game=spider-1#)
-  - [Spider Solitaire Two Suits](https://b6.games/solitaire/?game=spider-2#)
-  - [Spider Solitaire Four Suits](https://b6.games/solitaire/?game=spider-4#)
-- iOS: https://itunes.apple.com/app/apple-store/id979061864
-- Android: https://play.google.com/store/apps/details?id=games.b6.solitaire
+- **Spider One Suit (Easy):** https://b6.games/solitaire/?game=spider-1
+- **Spider Two Suits (Medium):** https://b6.games/solitaire/?game=spider-2
+- **Spider Four Suits (Hard):** https://b6.games/solitaire/?game=spider-4
+- **iOS (App Store):** https://itunes.apple.com/app/apple-store/id979061864?pt=117941871&ct=b6.games&mt=8
+- **Android (Google Play):** https://play.google.com/store/apps/details?id=com.ligeria.solitaire
+- **Full Collection:** [Solitaire Kingdom — All 18 Free Solitaire Games](../README.md)
 
 ---
 
-## History
+## Quick Facts
 
-The origins of Spider Solitaire date back to the **early 20th century**, though the exact inventor is unknown. The name "Spider" likely comes from the fact that the game requires building **eight completed sequences** - similar to a spider having eight legs.
-
-Spider Solitaire became globally recognized when **Microsoft** introduced it as part of its Windows operating system in **1998**. The game’s addictive nature and built-in score tracking made it a casual classic among office workers and home users alike.
-
-Today, Spider Solitaire remains one of the most-played digital card games, available across **mobile, web, and desktop platforms** - often with multiple difficulty levels such as *1 Suit*, *2 Suits*, and *4 Suits*.
-
----
-
-## Rules of Spider Solitaire
-
-### 🃏 Objective
-The goal is to arrange all the cards in descending sequences from **King to Ace** of the same suit within the tableau. Once a complete sequence is formed, it is automatically removed from the tableau. The game is won when all eight sequences are completed.
+- **Deck:** 2 standard 52-card decks (104 cards)
+- **Layout:** 10 tableau columns (four columns of 6 cards, six columns of 5 cards) + 50-card stock pile
+- **Goal:** Build 8 complete same-suit **King → Ace** sequences
+- **Difficulty:** Easy (1 Suit), Medium (2 Suits), Hard (4 Suits)
+- **Play Time:** 5–15 minutes per deal
 
 ---
 
-### 🎴 Setup
-- Played with **two standard 52-card decks (104 cards)**.
-- **Ten tableau columns** are dealt:
-  - The first four columns have **6 cards** each.
-  - The remaining six columns have **5 cards** each.
-  - Only the **top card** in each column is face up.
-- The remaining 50 cards form the **stock pile** (to deal more cards later).
+## How to Play Spider Solitaire (Rules)
+
+### Objective
+Arrange all 104 cards into **eight complete same-suit descending sequences** from **King down to Ace** (**K → Q → J → 10 → … → 2 → A**). Each time a full King-to-Ace sequence of the same suit is completed, it is automatically cleared from the tableau. Clear all eight sequences to win.
+
+### Setup
+- Deal **54 cards** into **ten tableau columns**:
+  - The first **four columns** receive **6 cards** each.
+  - The remaining **six columns** receive **5 cards** each.
+  - Only the **top card** of each column starts face up; all cards underneath are face down.
+- Place the remaining **50 cards** face down as the **stock pile** (five deals of 10 cards).
+
+### Gameplay
+1. **Build Down by Rank:** You may place any exposed card onto a card that is **one rank higher**, regardless of suit (for example, a 7 of Hearts onto an 8 of Spades).
+2. **Move In-Suit Sequences:** You can move multiple cards together as a group **only if they form a descending sequence of the same suit** (for example, ♠10–♠9–♠8).
+3. **Empty Columns:** Any exposed card or valid same-suit sequence can be moved into an empty tableau column.
+4. **Deal from Stock:** Click the stock pile to deal one new face-up card onto each of the 10 tableau columns. You can only deal when **every column has at least one card** (no empty columns).
+5. **Clear Completed Runs:** As soon as you complete a full **King-to-Ace** run of the **same suit**, it is removed automatically, freeing valuable tableau space.
+
+### Difficulty Levels in Solitaire Kingdom
+- **[Spider One Suit](https://b6.games/solitaire/?game=spider-1) (Beginner):** All 104 cards share one suit — ideal for learning Spider's flow and empty-column tactics.
+- **[Spider Two Suits](https://b6.games/solitaire/?game=spider-2) (Intermediate):** Uses two suits (Spades and Hearts) for a balanced mix of strategy and accessibility.
+- **[Spider Four Suits](https://b6.games/solitaire/?game=spider-4) (Expert):** Uses all four suits — the classic full-strength test of planning and patience.
+
+### Winning the Game
+You win when all **eight complete King-to-Ace same-suit sequences** are assembled and removed from the tableau.
 
 ---
 
-### 🔁 Gameplay
-1. **Move Cards:** You can move cards in descending order (King → Queen → Jack → ... → Ace), regardless of suit.
-2. **Build Sequences:** To move a sequence of cards, all cards in that sequence must be of the **same suit**.
-3. **Empty Columns:** Any card (or sequence starting with a King) can be placed into an empty column.
-4. **Deal New Cards:** When no further moves are possible or you wish to continue, click the stock pile to deal one new card onto each tableau column.
-   - You can only deal new cards when **no empty columns** exist.
-5. **Remove Completed Sequences:** Once a full King-to-Ace sequence of the same suit is created, it is automatically removed.
+## Spider Solitaire Strategy Tips
+
+- **Uncover face-down cards early:** Revealing hidden cards gives you more options and helps you spot where key Kings and Aces are buried.
+- **Prioritize same-suit building:** Mixed-suit stacks lock cards in place because they cannot move as a unit. Build in-suit whenever possible.
+- **Create and protect empty columns:** Empty columns are your strongest tool in Spider Solitaire — use them to untangle mixed stacks and assemble long in-suit sequences.
+- **Delay dealing from the stock:** Exhaust every productive move on the board before dealing a new row of 10 cards, which will cover all your active stacks.
+- **Build from high cards down:** Starting sequences on Kings, Queens, and Jacks prevents lower cards from blocking full runs later.
 
 ---
 
-### 🧠 Difficulty Levels
-Spider Solitaire often comes in three main variations:
-- **1 Suit (Easy):** All cards are of the same suit - good for beginners.
-- **2 Suits (Medium):** Typically spades and hearts - adds more challenge.
-- **4 Suits (Hard):** Uses all four suits - requires high-level strategy and planning.
+## Variations
+
+- **[Spider One Suit](https://b6.games/solitaire/?game=spider-1) / [Two Suits](https://b6.games/solitaire/?game=spider-2) / [Four Suits](https://b6.games/solitaire/?game=spider-4):** Three classic difficulty tiers playable in Solitaire Kingdom.
+- **[Scorpion Solitaire](scorpion_solitaire.md)** ([Play Online](https://b6.games/solitaire/?game=spider-scorpion)): Single-deck Spider relative where you can move any face-up card along with the stack below it.
+- **[Simple Simon Solitaire](simple_simon_solitaire.md)** ([Play Online](https://b6.games/solitaire/?game=spider-simplesimon)): Single-deck open-hand Spider variant where all 52 cards are visible from the start.
 
 ---
 
-### 🏆 Winning the Game
-You win when all **eight full sequences (King → Ace)** are completed and removed from the tableau.  
-The game can be scored based on moves, time, or number of undos used, depending on the platform.
+## History & Fun Fact
+
+Spider Solitaire dates back to the **early 20th century** (with printed rules appearing by 1917). Its name refers to the **eight completed sequences** required to win — mirroring a spider's eight legs.
+
+The game exploded in global popularity when **Microsoft** introduced it in **Windows 98 Plus!** and bundled it directly into **Windows XP** and **Windows Vista**, turning Spider into one of the most played PC games in history.
+
+**Fun Fact:** During the Windows XP era, Spider Solitaire regularly rivaled Klondike as the most played built-in Windows game, with dedicated players logging hours every week chasing Four-Suit victories.
 
 ---
 
-## Strategy Tips
-- **Expose hidden cards early.** Focus on uncovering face-down cards to open new possibilities.
-- **Build in-suit sequences.** Mixing suits makes rearranging harder later.
-- **Keep empty columns.** They’re vital for moving long sequences.
-- **Delay dealing new cards.** Always exhaust current moves first to avoid locking cards.
+## Frequently Asked Questions
+
+### Which Spider Solitaire mode is best for beginners?
+Start with **[Spider One Suit](https://b6.games/solitaire/?game=spider-1)**. Because every card is the same suit, any descending sequence can move together, making it easy to learn empty-column strategy before stepping up to [Two Suits](https://b6.games/solitaire/?game=spider-2) and [Four Suits](https://b6.games/solitaire/?game=spider-4).
+
+### Why can't I deal from the stock pile in Spider Solitaire?
+Standard Spider Solitaire rules require **every tableau column to contain at least one card** before you can deal a new row from the stock. Place at least one card into each empty column first.
+
+### Can I play Spider Solitaire free online without downloading anything?
+Yes. All three difficulty levels — [1 Suit](https://b6.games/solitaire/?game=spider-1), [2 Suits](https://b6.games/solitaire/?game=spider-2), and [4 Suits](https://b6.games/solitaire/?game=spider-4) — run free online in any desktop or mobile browser via Solitaire Kingdom, with automatic progress saving and unlimited Undo.
 
 ---
 
-## Fun Fact 💡
-When Microsoft added Spider Solitaire to Windows XP, it was estimated that the average user spent **over 7 hours per week** playing it - making it one of the most beloved built-in computer games of all time.
+## Related Solitaire Games
+
+- **[Scorpion Solitaire](scorpion_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-scorpion)
+- **[Simple Simon Solitaire](simple_simon_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-simplesimon)
+- **[Klondike Solitaire](klondike_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=klondike-1)
+- **[FreeCell Solitaire](freecell_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=freecell-freecell)
+- **[Forty Thieves Solitaire](forty_thieves_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=klondike-fortythieves)
 
 ---
 
-### Related Games
-- **FreeCell Solitaire**
-- **Klondike Solitaire**
-- **Scorpion Solitaire**
-- **Simple Simon Solitaire**
-
----
-
-*Written by B6 Games - creators of the Free Solitaire Collection featuring Spider, Klondike, FreeCell, Pyramid, and more!*
+*Part of **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) — play 18 classic solitaire card games free online on desktop, tablet, and mobile.*

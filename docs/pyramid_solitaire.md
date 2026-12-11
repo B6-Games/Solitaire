@@ -1,121 +1,105 @@
-# 🔺 Pyramid Solitaire: Overview, History, and Rules
+# Pyramid Solitaire — Rules, Strategy & Play Free Online
 
-## Overview
+**Pyramid Solitaire** is a classic pairing solitaire card game where your goal is to clear a **28-card pyramid** by matching pairs of uncovered cards that **add up to 13**. In **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/), you can play **Pyramid** and **Pyramid Easy** free online 24/7 directly in your browser with no download or registration required.
 
-**Pyramid Solitaire** is a fun and unique variation of classic solitaire where the goal is to remove pairs of cards that add up to **13**.  
-It’s a mix of strategy, simple math, and luck - offering a different kind of challenge compared to stacking-based solitaire games like Klondike or FreeCell.
+Fast to learn and deeply satisfying, Pyramid Solitaire blends simple mental math with careful layer-by-layer planning — offering a refreshing change of pace from stacking games like Klondike and FreeCell.
 
-The game is played with **one standard 52-card deck** arranged in a pyramid shape, with cards overlapping each other.  
-Because only uncovered cards can be paired, every move requires careful thought and planning.
+## Play Pyramid Solitaire Free Online
 
----
-
-## Links
-- Web: https://b6.games/solitaire/
-- iOS: https://itunes.apple.com/app/apple-store/id979061864
-- Android: https://play.google.com/store/apps/details?id=games.b6.solitaire
+- **Pyramid (Classic):** https://b6.games/solitaire/?game=pyramid-pyramidnormal
+- **Pyramid Easy (Relaxed):** https://b6.games/solitaire/?game=pyramid-0
+- **iOS (App Store):** https://itunes.apple.com/app/apple-store/id979061864?pt=117941871&ct=b6.games&mt=8
+- **Android (Google Play):** https://play.google.com/store/apps/details?id=com.ligeria.solitaire
+- **Full Collection:** [Solitaire Kingdom — All 18 Free Solitaire Games](../README.md)
 
 ---
 
-## History
+## Quick Facts
 
-Pyramid Solitaire dates back to the **mid-20th century** and is part of a family of “adding” solitaire games that involve pairing cards to reach a target value.  
-Its exact origins are unclear, but it became widely recognized through **card game books** and later gained popularity on **computers and mobile devices**.
-
-The digital version of Pyramid Solitaire became especially well-known after being included in **Microsoft Entertainment Pack** in the 1990s and later in **Windows Solitaire collections**.  
-Today, it remains a popular casual game across web and mobile platforms for players who enjoy relaxing yet brain-stimulating challenges.
-
----
-
-## Rules of Pyramid Solitaire
-
-### 🃏 Objective
-
-Remove all the cards from the **pyramid** by pairing cards that **add up to 13** in value.
+- **Deck:** 1 standard 52-card deck
+- **Layout:** 28-card pyramid (7 rows: 1 to 7 cards) + 24-card stock pile + waste pile
+- **Matching Rule:** Pair any two uncovered cards totaling **13** (Kings clear alone)
+- **Difficulty:** Beginner-friendly (Pyramid Easy) to Moderate (Classic Pyramid)
+- **Play Time:** 2–5 minutes per round
 
 ---
 
-### 🎴 Card Values
+## How to Play Pyramid Solitaire (Rules)
 
-- **King (K)** = 13 (can be removed alone)  
-- **Queen (Q)** = 12  
-- **Jack (J)** = 11  
-- **10** = 10, **9** = 9, ... **Ace (A)** = 1
+### Objective
+Remove all **28 cards from the pyramid** by pairing uncovered cards whose values **add up to 13**.
 
----
+### Card Values
+- **King (K)** = **13** *(removed on its own)*
+- **Queen (Q)** = **12** *(pairs with Ace)*
+- **Jack (J)** = **11** *(pairs with 2)*
+- **10** = 10 *(pairs with 3)* · **9** = 9 *(pairs with 4)* · **8** = 8 *(pairs with 5)* · **7** = 7 *(pairs with 6)*
+- **Ace (A)** = **1** *(pairs with Queen)*
 
-### 🧱 Setup
+### Setup
+- Use **one standard 52-card deck**.
+- Deal **28 cards face up** into a **7-row pyramid**: 1 card at the apex, 2 in the second row, 3 in the third, down to **7 cards** in the bottom row. Each row overlaps the row above it.
+- Place the remaining **24 cards** face down as the **stock pile**.
+- Only **uncovered cards** (cards with neither lower-left nor lower-right card resting on top of them) are playable.
 
-- Use **one standard 52-card deck**.  
-- Deal **28 cards** into a pyramid layout:  
-  - 1 card in the first row  
-  - 2 in the second  
-  - 3 in the third  
-  - ... up to **7 cards** in the bottom row  
-- The remaining **24 cards** form the **stock pile**, placed face down.
+### Gameplay
+1. **Pair Cards Totaling 13:** Select any two uncovered cards whose values add up to **13** (for example, 8 + 5, 10 + 3, Queen + Ace). Suits and colors do not matter.
+2. **Clear Kings Alone:** Kings equal 13, so any uncovered King can be clicked and removed by itself.
+3. **Draw from Stock & Waste:** Turn cards from the **stock pile** into the **waste pile**. You can pair the top waste card (and exposed stock card, depending on mode) with any uncovered pyramid card.
+4. **Clear the Pyramid:** Keep pairing until the entire 28-card pyramid is cleared.
 
-Only **uncovered cards** (not blocked by others) are available for play.
-
----
-
-### 🔁 Gameplay
-
-1. **Pair Cards That Add to 13**  
-   - Remove pairs of uncovered cards that total 13 (e.g., 8 + 5, 10 + 3, etc.).  
-   - Kings are worth 13 and can be removed on their own.
-
-2. **Use the Stock Pile**  
-   - Draw cards one at a time from the stock pile to pair with uncovered pyramid cards.
-
-3. **Waste Pile**  
-   - If a stock card can’t be paired immediately, it moves to the **waste pile**.  
-   - Only the top card of the waste pile is playable.
-
-4. **Continue Until the Pyramid Is Cleared**  
-   - The game is won when all cards in the pyramid are removed.
+### Winning the Game
+You win as soon as **all 28 pyramid cards** are removed. If the stock runs out and no legal pairs remain, the round ends — though you can use **Undo** or **Restart Deal** to try a better line.
 
 ---
 
-### 🏆 Winning the Game
+## Pyramid Solitaire Strategy Tips
 
-You win when **all pyramid cards** have been successfully paired and removed.  
-If no moves remain and cards are left in the pyramid, the game is lost.
-
-Many digital versions allow **redeals** or **extra stock passes** to make the game more forgiving.
-
----
-
-## Strategy Tips
-
-- **Focus on freeing blocked cards.** Removing cards near the top of the pyramid early opens more moves.  
-- **Plan ahead.** Check which cards are available before removing pairs.  
-- **Save Kings wisely.** Remove them only when they don’t block useful cards.  
-- **Use stock carefully.** Avoid wasting valuable pairing cards from the deck too early.  
-- **Think in layers.** Each move can unlock multiple future options - prioritize flexibility.
+- **Clear Kings immediately:** Kings never pair with anything else, so removing an uncovered King always opens the cards above it for free.
+- **Work evenly across the pyramid:** Removing cards from the widest rows and keeping both sides balanced prevents tall, isolated columns from trapping key cards.
+- **Check what a pair unlocks:** When you have two ways to pair a card (for example, two different 8s to pair with a 5), pick the one that uncovers **two cards** instead of one — or frees a buried King or high-value match.
+- **Pair pyramid cards with each other first:** Matching two pyramid cards removes two obstacles at once and saves your stock cards for later.
+- **Track remaining ranks:** If three 6s are already gone and a 7 is still buried under a card you need, prioritize freeing that 7 before the last 6 passes through the stock.
 
 ---
 
 ## Variations
 
-- **Easy Pyramid:** Allows unlimited redeals or smaller pyramid sizes.  
-- **Relaxed Pyramid:** Allows pairing between the waste pile and stock pile.  
-- **TriPeaks (Three Peaks):** A popular modern variation featuring three overlapping pyramids and faster-paced play.
+- **[Pyramid Easy](https://b6.games/solitaire/?game=pyramid-0):** More forgiving Pyramid rules with easier stock access — great for beginners and relaxed play.
+- **[Golf Solitaire](golf_solitaire.md)** ([Classic](https://b6.games/solitaire/?game=golf-golf) · [Golf Easy](https://b6.games/solitaire/?game=golf-golfeasy)): Fast 2-to-5-minute companion game where you chain cards one rank higher or lower.
+- **TriPeaks (Three Peaks):** Popular modern relative using three overlapping peaks and one-rank-up/down chaining.
 
 ---
 
-## Fun Fact 💡
+## History & Fun Fact
 
-In many versions of Microsoft’s Pyramid Solitaire, the game tracks your **clearing streak** - rewarding players who can clear multiple pyramids in a row without losing.
+Pyramid Solitaire dates back to the **mid-20th century** (sometimes published under the name *Tut's Tomb*) as part of the classic family of "adding" patience games. It became a household favorite after appearing in **Microsoft Entertainment Pack** in the 1990s and later in Windows solitaire collections.
 
----
-
-### Related Games
-
-- **TriPeaks Solitaire**  
-- **Golf Solitaire**  
-- **Klondike Solitaire**  
-- **Spider Solitaire**
+**Fun Fact:** Because every card in the 28-card pyramid is visible from the opening deal, skilled players can often spot unsolvable traps early — like a card sitting directly underneath its only remaining partner!
 
 ---
 
-*Written by B6 Games - creators of the Free Solitaire Collection featuring Pyramid, Klondike, Spider, FreeCell, and more!*
+## Frequently Asked Questions
+
+### What cards add up to 13 in Pyramid Solitaire?
+Valid pairs are **Queen (12) + Ace (1)**, **Jack (11) + 2**, **10 + 3**, **9 + 4**, **8 + 5**, and **7 + 6**. **Kings (13)** are cleared by themselves.
+
+### What is the difference between Pyramid and Pyramid Easy?
+**[Pyramid Easy](https://b6.games/solitaire/?game=pyramid-0)** uses more forgiving stock and pairing rules than classic **[Pyramid](https://b6.games/solitaire/?game=pyramid-pyramidnormal)**, resulting in a much higher win rate for casual sessions.
+
+### Can I play Pyramid Solitaire free online without downloading an app?
+Yes. Play both [Pyramid](https://b6.games/solitaire/?game=pyramid-pyramidnormal) and [Pyramid Easy](https://b6.games/solitaire/?game=pyramid-0) free online in any desktop or mobile browser via Solitaire Kingdom, with automatic progress saving and large-card themes.
+
+---
+
+## Related Solitaire Games
+
+- **[Golf Solitaire](golf_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=golf-golf)
+- **[Klondike Solitaire](klondike_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=klondike-1)
+- **[Spider Solitaire](spider_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-1)
+- **[FreeCell Solitaire](freecell_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=freecell-freecell)
+- **[Easthaven Solitaire](easthaven_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=klondike-easthaven)
+
+---
+
+*Part of **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) — play 18 classic solitaire card games free online on desktop, tablet, and mobile.*

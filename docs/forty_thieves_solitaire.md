@@ -1,117 +1,97 @@
-# 🏴‍☠️ Forty Thieves Solitaire: Rules, History, and How to Play Online
+# Forty Thieves Solitaire — Rules, Strategy & Play Free Online
 
-## Overview
+**Forty Thieves Solitaire** — also known as *Napoleon at St. Helena* — is one of the most challenging and strategic two-deck solitaire card games ever created. You can play **Forty Thieves Solitaire free online** in **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) directly in your browser on desktop, tablet, or mobile with no download or registration required.
 
-**Forty Thieves Solitaire** - also known as *Napoleon at St. Helena* - is one of the most challenging and strategic solitaire card games ever created.  
-Played with **two standard 52-card decks (104 cards)**, it requires patience, planning, and precision.  
+Played with **two standard 52-card decks (104 cards)**, Forty Thieves tasks you with building **eight foundation piles** by suit from **Ace to King** using strict single-card moves and same-suit tableau building.
 
-The goal is to build **eight foundation piles**, one for each suit, in ascending order from **Ace to King**.  
-Unlike Klondike or Spider, very few moves are possible at any given time, making **Forty Thieves** a true test of skill for advanced solitaire players.
+## Play Forty Thieves Solitaire Free Online
 
-If you’re ready for a real challenge, you can **play Forty Thieves Solitaire online for free** - no downloads or registration required.
-
----
-
-## Links
-- Web: https://b6.games/solitaire/
-- iOS: https://itunes.apple.com/app/apple-store/id979061864
-- Android: https://play.google.com/store/apps/details?id=games.b6.solitaire
-  
----
-
-## History of Forty Thieves Solitaire
-
-The game dates back to the **early 19th century**, where it was commonly played by officers and nobility.  
-Its nickname, *Napoleon at St. Helena*, comes from the legend that **Napoleon Bonaparte** played it during his exile on the island of St. Helena - though there’s no historical proof of that story.
-
-Forty Thieves gained widespread popularity through **card game manuals** in the early 1900s and later through **digital collections**, where it stood out as one of the toughest yet most rewarding solitaire variations.  
-Today, it remains a favorite among players who enjoy **pure logic, minimal luck,** and **long-form gameplay.**
+- **Web (Play Free Online):** https://b6.games/solitaire/?game=klondike-fortythieves
+- **iOS (App Store):** https://itunes.apple.com/app/apple-store/id979061864?pt=117941871&ct=b6.games&mt=8
+- **Android (Google Play):** https://play.google.com/store/apps/details?id=com.ligeria.solitaire
+- **Full Collection:** [Solitaire Kingdom — All 18 Free Solitaire Games](../README.md)
 
 ---
 
-## Rules of Forty Thieves Solitaire
+## Quick Facts
 
-### 🃏 Objective
-
-Build all **eight foundation piles** by suit, in ascending order from **Ace to King**.  
-Once all cards are moved to the foundations, you win.
-
----
-
-### 🎴 Setup
-
-- Played with **two full decks (104 cards)**.  
-- Deal **ten tableau columns**, each with **four face-up cards**.  
-- The remaining cards form the **stock pile**, face down.  
-- The top of the stock can be turned up one card at a time into the **waste pile**.  
-- The **foundations** start empty and are built by suit in ascending order.
+- **Deck:** 2 standard 52-card decks (104 cards)
+- **Layout:** 10 tableau columns of 4 face-up cards (40 cards), 8 foundation piles, 1 stock pile (64 cards), 1 waste pile
+- **Building Rule:** Down in rank, **same suit** — **one card at a time**
+- **Difficulty:** High — classic test of foresight and space management
 
 ---
 
-### 🔁 Gameplay
+## How to Play Forty Thieves Solitaire (Rules)
 
-1. **Build Tableau Columns**  
-   - Build in **descending order by suit** (e.g., ♣️9 on ♣️10).  
-   - Only **one card at a time** can be moved.  
-   - Empty columns can only be filled with a **King**.
+### Objective
+Build all **eight foundation piles** (two per suit) in ascending order by suit from **Ace to King**. Once all 104 cards reach the foundations, you win.
 
-2. **Use the Stock and Waste Pile**  
-   - Draw one card at a time from the **stock pile**.  
-   - You can move the top card of the **waste pile** onto the tableau or foundation if it fits.
+### Setup
+- Combine **two standard 52-card decks (104 cards)**.
+- Deal **40 cards face up** into **10 tableau columns** of **4 cards each** (giving the game its name, "Forty Thieves").
+- Place the remaining **64 cards** face down as the **stock pile**.
+- Leave space for **8 foundation piles** and a **waste pile**.
 
-3. **Build Foundations**  
-   - Move cards to foundations starting with Aces, building upward by suit (Ace → King).
+### Gameplay
+1. **Build Tableau Columns (Same Suit, Single Card):** Build cards in **descending order of the same suit** (for example, 9 of Clubs on 10 of Clubs). Only **one exposed top card** can be moved at a time.
+2. **Empty Columns:** Empty columns are your primary workspace — fill them strategically to break up buried stacks and rearrange cards.
+3. **Draw from Stock:** Flip one card at a time from the **stock pile** to the **waste pile**. Only the top card of the waste pile is available to move onto the tableau or a foundation.
+4. **Build Foundations:** Start each of the eight foundation piles with an **Ace** and build upward by suit (**Ace → 2 → … → King**).
 
-4. **Winning the Game**  
-   - The game is won when all 104 cards are correctly placed into the eight foundations.
+### Winning the Game
+You win when all **104 cards** are built onto the eight foundation piles from Ace to King. Because only one card moves at a time, victory depends on creating empty columns and avoiding deadlocks.
 
 ---
 
-## 🧠 Strategy Tips for Forty Thieves Solitaire
+## Forty Thieves Solitaire Strategy Tips
 
-- **Focus on freeing columns early.** Open spaces are crucial for maneuvering cards.  
-- **Play Aces and low cards quickly.** They unlock foundation progress and free up the tableau.  
-- **Avoid blocking key cards.** Moving cards too early can block sequences later on.  
-- **Keep suits aligned.** You can only build within the same suit - mixing suits limits your options.  
-- **Use the waste pile carefully.** Always check if a card can be moved to a foundation before covering it with a new draw.
+- **Create empty columns early:** Empty tableau columns are your single biggest advantage — they let you temporarily park cards to uncover buried Aces and low cards.
+- **Move Aces and low cards immediately:** Sending Aces, 2s, and 3s to the foundations opens space without hurting tableau flexibility.
+- **Avoid burying low cards:** Before placing a high card onto a column, check what lies underneath — trapping an Ace or 2 deep in a column can cost you the game.
+- **Keep suits organized:** Since tableau building is strictly by suit, build clean descending same-suit runs so cards can peel off smoothly to the foundations later.
+- **Check the waste pile before drawing:** Always scan for foundation and tableau plays before turning the next stock card and covering the current waste card.
 
 ---
 
 ## Variations
 
-- **Little Forty Thieves:** A simplified version with fewer tableau columns.  
-- **Double Klondike:** Also uses two decks but allows more flexible building rules.  
-- **Streets and Alleys:** Similar layout but all cards are visible from the start.  
-- **Forty and Eight:** Allows building regardless of suit, making it easier for beginners.
+- **[Klondike Two Decks](https://b6.games/solitaire/?game=klondike-twodecks):** Another 104-card solitaire challenge, with alternating-color building and multi-card moves.
+- **[FreeCell Two Decks](https://b6.games/solitaire/?game=freecell-twodecks):** Double-deck open-information solitaire with free cells for deep tactical play.
+- **Forty and Eight:** A more forgiving cousin that allows one redeal through the stock.
+- **Little Forty Thieves (Josephine / Lucas):** Variants with different column sizes or multi-card in-suit moves.
 
 ---
 
-## Fun Fact 💡
+## History & Fun Fact
 
-Only about **10% of Forty Thieves Solitaire games** are winnable - making it one of the hardest solitaire games ever.  
-That difficulty is part of its charm - winning even once feels like a major victory!
+Forty Thieves dates back to the **early 19th century** and is one of the oldest recorded two-deck patience games. Its famous alternate name, *Napoleon at St. Helena*, comes from the popular legend that **Napoleon Bonaparte** played it during his exile on the island of St. Helena — though historians have never found definitive proof.
 
----
-
-## Why Play Forty Thieves Solitaire Online?
-
-- ✅ **Free to play** - no downloads or sign-ups required.  
-- 🧩 **Challenging gameplay** - perfect for experienced players.  
-- 🕹️ **Play instantly** on desktop or mobile.  
-- 💡 **Train your brain** - improve focus, logic, and planning skills.  
-
-Play **Forty Thieves Solitaire online for free** today and test your mastery of one of the most iconic card games of all time!
+**Fun Fact:** Classic Forty Thieves has a notoriously low win rate — typically around **10% with standard rules** — making every completed deal a genuine badge of honor for solitaire fans.
 
 ---
 
-### Related Games
+## Frequently Asked Questions
 
-- **Spider Solitaire**  
-- **Klondike Solitaire**  
-- **Scorpion Solitaire**  
-- **FreeCell Solitaire**  
-- **Easthaven Solitaire**
+### Why is it called Forty Thieves Solitaire?
+The game gets its name from the **40 face-up cards** dealt across 10 tableau columns of 4 cards each at the start of every deal.
+
+### Can you move a stack of cards at once in Forty Thieves?
+In classic Forty Thieves, you can only move **one card at a time**. To relocate a multi-card sequence, you must use **empty tableau columns** as temporary holding spaces.
+
+### Is Forty Thieves Solitaire hard to win?
+Yes — Forty Thieves is widely considered one of the hardest classic solitaire games. Creating empty columns early and using Solitaire Kingdom's **Undo** and **Restart Deal** options helps you master its strategy.
 
 ---
 
-*Written by B6 Games - creators of the Free Solitaire Collection featuring Forty Thieves, Spider, Klondike, FreeCell, Pyramid, and more!*
+## Related Solitaire Games
+
+- **[Klondike Solitaire](klondike_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=klondike-1)
+- **[Easthaven Solitaire](easthaven_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=klondike-easthaven)
+- **[Spider Solitaire](spider_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-4)
+- **[FreeCell Solitaire](freecell_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=freecell-freecell)
+- **[Scorpion Solitaire](scorpion_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-scorpion)
+
+---
+
+*Part of **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) — play 18 classic solitaire card games free online on desktop, tablet, and mobile.*

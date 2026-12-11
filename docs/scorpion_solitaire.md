@@ -1,113 +1,100 @@
-# 🦂 Scorpion Solitaire: Overview, History, and Rules
+# Scorpion Solitaire — Rules, Strategy & Play Free Online
 
-## Overview
+**Scorpion Solitaire** is a strategic single-deck patience card game in the **Spider Solitaire** family with a signature twist: you can move **any face-up card along with every card stacked below it**, even if they aren't in order. You can play **Scorpion Solitaire free online** in **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) directly in your browser on desktop, tablet, or mobile with no download or registration required.
 
-**Scorpion Solitaire** is a challenging and engaging variation of the classic solitaire family - combining elements of **Spider Solitaire** and **Simple Simon**.  
-It’s played with **one standard 52-card deck** and requires strategic thinking to uncover hidden cards and build descending sequences from **King to Ace** within the tableau.
+Played with **one standard 52-card deck**, Scorpion challenges you to uncover hidden cards and assemble **four complete same-suit sequences from King down to Ace**.
 
-Scorpion is known for being more difficult than most solitaire games. While luck plays a role, success largely depends on foresight, planning, and efficient use of empty spaces.
+## Play Scorpion Solitaire Free Online
 
----
-
-## Links
-- Web: https://b6.games/solitaire/
-- iOS: https://itunes.apple.com/app/apple-store/id979061864
-- Android: https://play.google.com/store/apps/details?id=games.b6.solitaire
+- **Web (Play Free Online):** https://b6.games/solitaire/?game=spider-scorpion
+- **iOS (App Store):** https://itunes.apple.com/app/apple-store/id979061864?pt=117941871&ct=b6.games&mt=8
+- **Android (Google Play):** https://play.google.com/store/apps/details?id=com.ligeria.solitaire
+- **Full Collection:** [Solitaire Kingdom — All 18 Free Solitaire Games](../README.md)
 
 ---
 
-## History
+## Quick Facts
 
-Scorpion Solitaire originated in the **early 20th century**, though its exact creator remains unknown.  
-The game gained recognition through traditional card game books and later through **digital solitaire collections** on computers and mobile apps.
-
-It shares many similarities with *Spider Solitaire* and *Simple Simon*, leading some historians to consider it a “transitional” variant that helped bridge traditional solitaire with modern digital versions.
-
-Today, Scorpion Solitaire is loved by players who enjoy more tactical and puzzle-like solitaire experiences.
-
----
-
-## Rules of Scorpion Solitaire
-
-### 🃏 Objective
-
-The goal of Scorpion Solitaire is to build **four complete sequences**, each from **King down to Ace** in the same suit.  
-Once a sequence is complete, it’s removed from the tableau. You win when all four suits are completed.
+- **Deck:** 1 standard 52-card deck (52 cards)
+- **Layout:** 7 tableau columns of 7 cards (49 cards total; 12 face down) + 3-card reserve/stock
+- **Building Rule:** Down in rank, **same suit**
+- **Signature Mechanic:** Move any face-up card along with all cards on top of it as a single group
+- **Empty Columns:** Kings (or stacks starting with a King) only
+- **Difficulty:** High — tactical and puzzle-like
 
 ---
 
-### 🎴 Setup
+## How to Play Scorpion Solitaire (Rules)
 
-- Played with **one standard 52-card deck**.  
-- Deal **49 cards** face up into **7 tableau columns**:
-  - The first four columns each get **7 cards**, with the **top three cards face down**.  
-  - The last three columns each get **7 cards**, all **face up**.  
-- The remaining **3 cards** are placed aside as the **stock pile**, face down.
+### Objective
+Build **four complete same-suit descending sequences** from **King down to Ace** (**K → Q → J → … → 2 → A**) within the tableau. Once a full King-to-Ace sequence of the same suit is formed, it is cleared. Clear all four suits to win.
 
-Only the top cards of the tableau piles are playable at first; as face-down cards are uncovered, they become available.
+### Setup
+- Use **one standard 52-card deck**.
+- Deal **49 cards** into **7 tableau columns** of **7 cards** each:
+  - In the **first 4 columns**, the bottom **3 cards** are dealt **face down** and the remaining **4 cards** are **face up** (12 hidden cards total).
+  - In the **last 3 columns**, all **7 cards** are dealt **face up**.
+- Set aside the remaining **3 cards** face down as the **stock (reserve)** pile.
 
----
+### Gameplay
+1. **Build Down by Suit:** Place a face-up card onto an exposed card at the bottom of another column if it is **one rank lower and the same suit** (for example, ♦6 onto ♦7).
+2. **Move Any Face-Up Card with Its Stack:** Unlike Spider, you may pick up **any face-up card** in a column — regardless of what cards lie below it — and move that card together with the entire stack below it onto a valid same-suit parent card.
+3. **Empty Columns:** Only a **King** (along with any cards stacked below it) can be moved into an empty tableau column.
+4. **Uncover Face-Down Cards:** Whenever all cards covering a face-down card are moved away, the hidden card automatically flips face up.
+5. **Deal the 3-Card Reserve:** When you run out of moves (or choose to bring in the final cards), click the stock pile to deal the **3 reserve cards** face up onto the **first three tableau columns**.
 
-### 🔁 Gameplay
-
-1. **Build in Descending Order (Same Suit)**  
-   - Cards can be placed on another card if it is **one rank higher** and of the **same suit**.  
-   - Example: You can place the ♦️6 on top of ♦️7.
-
-2. **Move Sequences**  
-   - You can move entire in-suit sequences together as a unit (e.g., ♠️10–♠️9–♠️8).
-
-3. **Empty Columns**  
-   - Only a **King** (or a sequence starting with a King) can be moved into an empty column.
-
-4. **Uncover Hidden Cards**  
-   - When a face-down card is uncovered, it’s immediately turned face up.
-
-5. **Deal the Stock**  
-   - After you’ve played all possible moves, deal the remaining **3 stock cards** - one onto each of the first three tableau columns.
+### Winning the Game
+You win when all 52 cards are organized into **four complete King-to-Ace sequences** of the same suit.
 
 ---
 
-### 🏆 Winning the Game
+## Scorpion Solitaire Strategy Tips
 
-You win when all cards are arranged into **four descending King-to-Ace sequences** of the same suit.  
-These sequences are usually automatically removed or visually separated when complete.
-
-If you reach a state where no moves are possible, the game ends - though careful planning can prevent deadlocks.
-
----
-
-## Strategy Tips
-
-- **Expose face-down cards early.** The faster you uncover hidden cards, the more flexible your moves become.  
-- **Focus on suit continuity.** Only same-suit sequences can move together; avoid mixing suits unless necessary.  
-- **Keep columns open.** Empty spaces are extremely valuable for moving Kings or long sequences.  
-- **Plan before dealing stock cards.** Once dealt, the stock cards can block columns if not used wisely.  
-- **Don’t rush to move Kings.** Only move them when it strategically helps free up new plays.
+- **Uncover the 12 face-down cards first:** Hidden cards in columns 1–4 are the biggest obstacle to winning — prioritize moves that flip them early.
+- **Avoid deadlocking columns with Aces:** Because nothing can be placed on an Ace, an Ace sitting at the bottom of a column blocks that column until you move the Ace onto its matching 2.
+- **Save the 3-card reserve until needed:** Exhaust productive moves before dealing the 3 stock cards, as they immediately cover columns 1–3.
+- **Use empty columns deliberately:** Only open a column when you have a **King** ready to claim it — ideally a King sitting on top of face-down cards or blocking a key sequence.
+- **Watch for reverse-order traps:** Moving a large unsorted stack onto a higher card can bury a needed card deeper; think two moves ahead before dragging big piles.
 
 ---
 
 ## Variations
 
-- **Easy Scorpion:** Uses fewer face-down cards or allows building regardless of suit.  
-- **Simple Simon:** A close variant where all cards start face up, making it more about logic than luck.  
-- **Spider Solitaire:** A related game played with two decks and more complex movement rules.
+- **[Spider Solitaire](spider_solitaire.md)** ([1 Suit](https://b6.games/solitaire/?game=spider-1) · [2 Suits](https://b6.games/solitaire/?game=spider-2) · [4 Suits](https://b6.games/solitaire/?game=spider-4)): Two-deck cousin where only ordered same-suit runs can move together.
+- **[Simple Simon Solitaire](simple_simon_solitaire.md)** ([Play Online](https://b6.games/solitaire/?game=spider-simplesimon)): Single-deck Spider variant where all 52 cards start face up.
+- **Wasp Solitaire:** A more forgiving Scorpion variant that allows any card (not just Kings) into an empty column.
 
 ---
 
-## Fun Fact 💡
+## History & Fun Fact
 
-Despite its difficulty, many experienced players prefer Scorpion over Spider because **all cards are in play from the start**, creating a perfect balance between luck and logic.
+Scorpion Solitaire emerged in the **early 20th century** and gained widespread popularity through classic patience rulebooks and later digital solitaire suites. Its unusual stack-moving rule sets it apart from almost every other solitaire game, creating a distinct puzzle rhythm.
 
----
-
-### Related Games
-
-- **Spider Solitaire**  
-- **Simple Simon Solitaire**  
-- **Eight Off Solitaire**  
-- **FreeCell Solitaire**
+**Fun Fact:** Because **49 of the 52 cards** are on the tableau from the very first move, Scorpion feels like a hybrid between **Spider** and **Yukon** — offering deep tactical control from move one while keeping just enough mystery in its 12 hidden cards and 3-card reserve.
 
 ---
 
-*Written by B6 Games - creators of the Free Solitaire Collection featuring Scorpion, Spider, Klondike, FreeCell, Pyramid, and more!*
+## Frequently Asked Questions
+
+### How is Scorpion Solitaire different from Spider Solitaire?
+Scorpion uses **one deck (52 cards)** instead of two, requires **same-suit building** on every move, restricts empty columns to **Kings**, and lets you move **any face-up card along with all cards stacked beneath it** even if those cards aren't in sequence.
+
+### When should I deal the 3 stock cards in Scorpion Solitaire?
+Wait until you have uncovered as many face-down cards as possible and have no better tableau moves left. Dealing the 3 reserve cards covers the first three columns, so timing that deal can make or break a game.
+
+### Can I play Scorpion Solitaire free online?
+Yes. You can play [Scorpion Solitaire free online](https://b6.games/solitaire/?game=spider-scorpion) directly in your browser in Solitaire Kingdom, with unlimited Undo, Restart Deal, and mobile/desktop support.
+
+---
+
+## Related Solitaire Games
+
+- **[Spider Solitaire](spider_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-1)
+- **[Simple Simon Solitaire](simple_simon_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-simplesimon)
+- **[FreeCell Solitaire](freecell_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=freecell-freecell)
+- **[Eight Off Solitaire](eight_off_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=freecell-eightoff)
+- **[Forty Thieves Solitaire](forty_thieves_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=klondike-fortythieves)
+
+---
+
+*Part of **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) — play 18 classic solitaire card games free online on desktop, tablet, and mobile.*

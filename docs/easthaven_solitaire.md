@@ -1,116 +1,98 @@
-# 🏠 Easthaven Solitaire: Rules, History, and How to Play Online for Free
+# Easthaven Solitaire — Rules, Strategy & Play Free Online
 
-## Overview
+**Easthaven Solitaire** (also known as *Easthaven Klondike*) is a fast-paced single-player card game that blends the alternating-color stacking of **Klondike Solitaire** with the stock-dealing mechanic of **Spider Solitaire**. You can play **Easthaven Solitaire free online** in **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) — directly in your browser on desktop, tablet, or mobile with no download or registration required.
 
-**Easthaven Solitaire** (also known as *Easthaven Klondike*) is a **classic single-player card game** that combines the best elements of **Klondike Solitaire** and **Spider Solitaire**.  
-Played with **one standard 52-card deck**, Easthaven is faster-paced and slightly more strategic than traditional Klondike - making it a favorite among players who enjoy short, skill-based card games.
+Played with a single 52-card deck, Easthaven challenges you to build all four foundation piles in ascending order by suit from **Ace to King** while managing sudden stock deals across every tableau column.
 
-The goal is simple: **build all four foundation piles** in ascending order by suit, from **Ace to King**.  
-What makes Easthaven special is its **integrated deal-and-play mechanic**, where cards from the stock are immediately added to the tableau during play - creating dynamic and unpredictable rounds.
+## Play Easthaven Solitaire Free Online
 
-If you love Solitaire and want a quicker challenge, **play Easthaven Solitaire online for free** on your favorite device - no download required!
-
----
-
-## Links
-- Web: https://b6.games/solitaire/
-- iOS: https://itunes.apple.com/app/apple-store/id979061864
-- Android: https://play.google.com/store/apps/details?id=games.b6.solitaire
+- **Web (Play Free Online):** https://b6.games/solitaire/?game=klondike-easthaven
+- **iOS (App Store):** https://itunes.apple.com/app/apple-store/id979061864?pt=117941871&ct=b6.games&mt=8
+- **Android (Google Play):** https://play.google.com/store/apps/details?id=com.ligeria.solitaire
+- **Full Collection:** [Solitaire Kingdom — All 18 Free Solitaire Games](../README.md)
 
 ---
 
-## History of Easthaven Solitaire
+## Quick Facts
 
-Easthaven Solitaire originated in the **early 20th century**, first appearing in printed card game collections around the 1930s.  
-It was designed as a faster and more tactical version of **Klondike Solitaire**, reducing downtime by blending dealing and play.
-
-The game’s popularity spread through **digital solitaire collections**, especially on **Windows PCs** and **mobile apps**, where players appreciated its shorter rounds and frequent action.  
-Today, Easthaven Solitaire remains a beloved **browser and mobile solitaire game**, often featured alongside Spider, FreeCell, and Pyramid in modern apps.
-
----
-
-## Rules of Easthaven Solitaire
-
-### 🃏 Objective
-
-Build all **four foundation piles** (♠️, ♥️, ♦️, ♣️) in ascending order, starting from **Ace to King**.
+- **Deck:** 1 standard 52-card deck
+- **Layout:** 7 tableau columns (3 cards each), 4 foundation piles, 1 stock pile (31 cards)
+- **Building Rule:** Down in rank, alternating colors (red on black, black on red)
+- **Stock Mechanic:** Deals 1 card onto every tableau column simultaneously
+- **Difficulty:** Moderate — faster and more tactical than standard Klondike
 
 ---
 
-### 🎴 Setup
+## How to Play Easthaven Solitaire (Rules)
 
-- Played with **one 52-card deck**.  
-- Deal **21 cards** face up into **seven tableau columns**, each containing **three cards**.  
-- Only the **top card** in each column is available for play.  
-- The remaining cards form the **stock pile**.  
-- Foundations begin empty and are built upward by suit.
+### Objective
+Build all **four foundation piles** (Spades, Hearts, Diamonds, Clubs) in ascending order by suit from **Ace to King**.
 
----
+### Setup
+- Use **one standard 52-card deck**.
+- Deal **21 cards** into **seven tableau columns** of **three cards** each, with the top card of each column face up and available for play.
+- Place the remaining **31 cards** face down as the **stock pile**.
+- Leave **four empty foundation piles** above the tableau.
 
-### 🔁 Gameplay
+### Gameplay
+1. **Build Tableau Columns:** Stack cards in **descending order** and **alternating colors** (for example, a red 6 on a black 7). You can move a single card or any properly ordered descending sequence of alternating colors.
+2. **Empty Columns:** Move a **King** (or a valid sequence starting with a King) into an empty tableau column — or any card/sequence in relaxed rulesets.
+3. **Deal from Stock:** Whenever you want more cards or have no useful moves left, click the **stock pile** to deal one card face up onto **each of the seven tableau columns** simultaneously (the final deal distributes the remaining cards across the first columns).
+4. **Build Foundations:** Move **Aces** to the foundation piles as soon as they are exposed, then build upward in suit (**Ace → 2 → … → King**).
 
-1. **Build Tableau Columns**  
-   - Build in **descending order** and **alternating colors** (e.g., red 6 on black 7).  
-   - You can move a single card or a sequence of properly ordered cards.
-
-2. **Empty Columns**  
-   - Only a **King (or a sequence starting with a King)** can be moved into an empty tableau column.
-
-3. **Deal Cards from the Stock**  
-   - When no more moves are available, deal one card from the stock onto **each tableau column** simultaneously.  
-   - This mechanic makes Easthaven more dynamic than Klondike.
-
-4. **Build Foundations**  
-   - Move Aces to the foundation piles as soon as they appear, then build upward in suit (Ace → King).
-
-5. **Winning the Game**  
-   - You win when all cards are successfully built into the four foundation piles.
+### Winning the Game
+You win when all 52 cards are moved onto the four foundation piles in ascending suit order.
 
 ---
 
-## 🧠 Strategy Tips for Easthaven Solitaire
+## Easthaven Solitaire Strategy Tips
 
-- **Expose hidden cards early.** Always focus on uncovering buried cards in the tableau first.  
-- **Prioritize empty columns.** Empty spaces are critical for rearranging long sequences.  
-- **Think before dealing.** Since stock cards go directly onto the tableau, plan ahead to avoid blocking moves.  
-- **Move Aces and low cards quickly.** These free up space and create chain reactions.  
-- **Alternate colors carefully.** Proper color alternation ensures longer move sequences later.
+- **Uncover hidden cards early:** Focus on flipping face-down tableau cards before dealing new rows from the stock.
+- **Exhaust useful moves before dealing:** Because every stock deal covers all seven columns at once, clear Aces, low cards, and helpful consolidations before clicking the stock.
+- **Build long alternating runs:** Combining cards into clean descending sequences keeps your columns tidy and reduces the risk of burying key cards on the next deal.
+- **Create and protect empty columns:** Open columns give you crucial maneuvering room to reorganize stacks and uncover buried Aces.
+- **Watch foundation balance:** Move Aces and 2s right away, but be careful about sending mid-rank cards to foundations if you still need them to hold opposite-color cards in the tableau.
 
 ---
 
 ## Variations
 
-- **Easthaven Two Decks:** Uses 104 cards for a longer and more complex challenge.  
-- **Draw Three Easthaven:** Deals three cards at a time from the stock (like Klondike by Threes).  
-- **Relaxed Easthaven:** Allows building regardless of suit or color, ideal for beginners.
+- **[Klondike (Turn 1)](klondike_solitaire.md)** ([Play Online](https://b6.games/solitaire/?game=klondike-1)): Traditional Klondike using a waste pile instead of dealing across the tableau.
+- **[Klondike Two Decks](https://b6.games/solitaire/?game=klondike-twodecks):** Extended 104-card Klondike for longer sessions.
+- **Easthaven Two Decks (Westcliff / Gypsy-style):** Uses 104 cards across more columns for a longer two-deck challenge.
+- **[Spider Solitaire](spider_solitaire.md)** ([Play Online](https://b6.games/solitaire/?game=spider-1)): Shares the row-by-row stock deal mechanic, played with two decks and in-suit runs.
 
 ---
 
-## Fun Fact 💡
+## History & Fun Fact
 
-Because Easthaven deals new cards directly into the tableau, many players call it the **“action version” of Klondike** - every move matters, and new opportunities appear with each deal.
+Easthaven Solitaire originated in the **early 20th century**, appearing in printed patience rulebooks around the 1930s as a quicker, more tactical alternative to Klondike. It later gained a loyal following through PC and mobile solitaire collections thanks to its brisk 5-to-10-minute rounds.
 
----
-
-## Why Play Easthaven Solitaire Online?
-
-- ✅ **Free to play** - no downloads or registration required.  
-- 📱 **Available on mobile, tablet, and desktop.**  
-- 🕹️ **Instant play** - enjoy quick, 5–10 minute games.  
-- 💡 **Perfect for strategy lovers** - easy to learn, hard to master.  
-
-Play Easthaven Solitaire online today and challenge your mind with this fast-paced classic card game!
+**Fun Fact:** Because the stock deals new cards directly onto every tableau column, players often call Easthaven the **"action version" of Klondike** — every deal reshapes the entire board at once.
 
 ---
 
-### Related Games
+## Frequently Asked Questions
 
-- **Klondike Solitaire**  
-- **Spider Solitaire**  
-- **FreeCell Solitaire**  
-- **Scorpion Solitaire**  
-- **Pyramid Solitaire**
+### How is Easthaven Solitaire different from Klondike?
+Easthaven deals **7 columns of 3 cards** instead of Klondike's 1-to-7 staircase, and there is **no waste pile**. Instead, clicking the stock deals one card onto every tableau column at once, similar to Spider Solitaire.
+
+### Is Easthaven Solitaire harder than Klondike?
+Easthaven is generally more tactical than Klondike Turn 1 because dealing from the stock covers all seven columns simultaneously. Timing each stock deal is the key to winning.
+
+### Can I play Easthaven Solitaire free online on mobile or desktop?
+Yes. Play [Easthaven Solitaire free online](https://b6.games/solitaire/?game=klondike-easthaven) in any modern browser via Solitaire Kingdom, or download the iOS and Android apps.
 
 ---
 
-*Written by B6 Games - creators of the Free Solitaire Collection featuring Easthaven, Klondike, Spider, FreeCell, Pyramid, and more!*
+## Related Solitaire Games
+
+- **[Klondike Solitaire](klondike_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=klondike-1)
+- **[Forty Thieves Solitaire](forty_thieves_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=klondike-fortythieves)
+- **[Spider Solitaire](spider_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-1)
+- **[FreeCell Solitaire](freecell_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=freecell-freecell)
+- **[Scorpion Solitaire](scorpion_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-scorpion)
+
+---
+
+*Part of **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) — play 18 classic solitaire card games free online on desktop, tablet, and mobile.*

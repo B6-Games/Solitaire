@@ -1,125 +1,110 @@
-# 🧱 Baker’s Game Solitaire: Rules, History, and How to Play Online
+# Baker's Game Solitaire — Rules, Strategy & Play Free Online
 
-## Overview
+**Baker's Game Solitaire** is the classic suit-pure predecessor to **FreeCell**. It shares FreeCell's iconic layout — **eight face-up tableau columns** and **four FreeCells** — but raises the strategic challenge by requiring tableau stacks to build **down by suit** instead of alternating colors. You can play **Baker's Game Solitaire free online** in **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) directly in your browser with no download or registration required.
 
-**Baker’s Game Solitaire** is the suit-pure ancestor of **FreeCell**.  
-Played with **one standard 52-card deck**, it looks like FreeCell at a glance-same four **FreeCells** and eight tableau columns-but it’s tougher because tableau stacks must build **down by suit** (not alternating colors).  
-Your objective is to move all cards to the **four foundation piles**, **Ace → King** by suit.
+With all 52 cards visible from move one, Baker's Game is a pure-logic patience puzzle built for players who love FreeCell and want a tighter, deeper challenge.
 
-Want a deeper challenge than FreeCell? **Play Baker’s Game Solitaire online for free**-perfect on mobile or desktop, no download required.
+## Play Baker's Game Solitaire Free Online
 
----
-
-## Links
-- Web: https://b6.games/solitaire/
-- iOS: https://itunes.apple.com/app/apple-store/id979061864
-- Android: https://play.google.com/store/apps/details?id=games.b6.solitaire
+- **Web (Play Free Online):** https://b6.games/solitaire/?game=freecell-bakersgame
+- **iOS (App Store):** https://itunes.apple.com/app/apple-store/id979061864?pt=117941871&ct=b6.games&mt=8
+- **Android (Google Play):** https://play.google.com/store/apps/details?id=com.ligeria.solitaire
+- **Full Collection:** [Solitaire Kingdom — All 18 Free Solitaire Games](../README.md)
 
 ---
 
-## History
+## Quick Facts
 
-Most sources attribute Baker’s Game to **C. L. Baker** in the **early 20th century**.  
-It later inspired **FreeCell**, which relaxed the building rule to alternating colors.  
-As solitaire collections moved to PC and mobile, Baker’s Game found a niche with players who enjoy **more deterministic, logic-heavy** gameplay.
-
----
-
-## Rules of Baker’s Game Solitaire
-
-### 🃏 Objective
-Build all four **foundations** from **Ace to King** in the same suit.
+- **Deck:** 1 standard 52-card deck (all 52 cards dealt face up)
+- **Layout:** 8 tableau columns (four of 7 cards, four of 6 cards), 4 FreeCells, 4 foundation piles
+- **Building Rule:** Down in rank, **same suit** (e.g., ♠8 on ♠9)
+- **Empty Columns:** Any exposed card or valid in-suit sequence
+- **Solvability:** Roughly **75%** of deals are solvable — much tighter than FreeCell
 
 ---
 
-### 🎴 Setup
-- **Deck:** One 52-card deck.  
-- **Tableau:** **8 columns**, all **face up** at deal:
-  - First **4 columns** with **7 cards** each  
-  - Last **4 columns** with **6 cards** each  
-- **FreeCells:** **4 open cells**, each holds one card.  
-- **Foundations:** Start empty (Aces go first).
+## How to Play Baker's Game Solitaire (Rules)
 
-> Snapshot: 8 columns, 4 FreeCells, build **down by suit** on the tableau, **up by suit** to foundations.
+### Objective
 
----
+Build all **four foundation piles** upward by suit from **Ace to King** (**A → 2 → 3 → … → K**).
 
-### 🔁 Gameplay
+### Setup
 
-1. **Tableau Building (Down by Suit)**  
-   - Place a card on a card **one rank higher of the same suit** (e.g., ♠8 on ♠9).  
-   - You may move **single cards** or **in-suit descending sequences** if you have space to simulate moving them one at a time (see Mobility).
+- Deal all **52 cards face up** into **eight tableau columns**:
+  - The first **four columns** receive **7 cards** each.
+  - The last **four columns** receive **6 cards** each.
+- Above the tableau are **four empty FreeCells** (each holds one card) and **four empty foundation piles**.
 
-2. **FreeCells (Temporary Holds)**  
-   - Each cell holds **one card**.  
-   - Use them as staging areas to reorganize and free key cards.
+### Gameplay
 
-3. **Empty Columns**  
-   - **Any card or in-suit sequence** may be moved to an empty tableau column.  
-   - (This is a key difference from games like Eight Off, which often require Kings.)
+1. **Build Tableau Columns (Down by Suit):** Place a card onto another card that is **one rank higher of the exact same suit** (for example, ♠8 on ♠9). You may move a single card or an ordered in-suit sequence within your current mobility limit.
+2. **Use FreeCells:** Park single exposed cards in any of the **four FreeCells** to uncover cards beneath them and reorganize columns.
+3. **Empty Columns:** **Any single card or valid in-suit sequence** may be placed into an empty tableau column (unlike [Eight Off](eight_off_solitaire.md), which restricts empty columns to Kings).
+4. **Build Foundations:** Move **Aces** to the foundations as soon as possible, then build upward in suit through **King**.
 
-4. **Foundations (Up by Suit)**  
-   - Move **Aces** to foundations when free, then build **A → 2 → … → K** in suit.
+### Mobility Rule
 
----
+You can drag a multi-card in-suit descending sequence in one move whenever you have enough open FreeCells and empty tableau columns to move the cards individually:
 
-### ♻️ Mobility (How Many Cards Can Move Together?)
+`Max movable cards = (empty FreeCells + 1) × 2^(empty tableau columns)`
 
-In most apps, moving a multi-card in-suit sequence is allowed if you have enough temporary space (empty cells/columns) to **simulate** moving the stack one card at a time.
+### Winning the Game
 
-A practical rule of thumb:
-Max movable cards ≈ (number of empty FreeCells + 1) × (number of empty columns + 1)
-If a long drag isn’t permitted, break the move into smaller steps using FreeCells and empties.
+You win when all 52 cards reach the four foundation piles in ascending suit order.
 
 ---
 
-### 🏆 Winning the Game
-You win when all cards are in the foundations **Ace → King** by suit.  
-With every card face up, outcomes hinge on **planning, timing,** and **space management**-not luck.
+## Baker's Game Strategy Tips
 
----
-
-## 🧠 Strategy Tips for Baker’s Game
-
-- **Keep suits pure.** Avoid mixing suits in partial stacks; only pure in-suit runs move as units.  
-- **Protect empty space.** FreeCells and empty columns are your **mobility engine**-use them, then reopen them quickly.  
-- **Surface Aces and low cards early.** Early foundation progress creates more legal placements.  
-- **Stage before stacking.** Park blockers in cells, assemble longer in-suit runs elsewhere, then collapse efficiently.  
-- **Plan King placements.** An early empty column makes it easier to maneuver high-rank cards and complete suit runs.
+- **Protect your FreeCells:** Because same-suit placements are far rarer than alternating-color placements, filling all four FreeCells locks the board much faster than in FreeCell.
+- **Create an empty column early:** An empty tableau column is essential in Baker's Game — it acts as a flexible staging lane for unpacking buried suits.
+- **Surface Aces and low cards first:** Scan the entire deal before moving and prioritize freeing Aces, 2s, and 3s that are buried deep in columns.
+- **Avoid burying lower cards of the same suit:** Placing a ♠9 on top of a column that hides ♠4 or ♠5 creates a self-block that is very expensive to undo.
+- **Build long in-suit runs deliberately:** Consolidate same-suit chains whenever doing so opens a column or exposes a needed card, not just for neatness.
 
 ---
 
 ## Variations & Close Relatives
 
-- **FreeCell:** Same layout but **build down by alternating colors**; more flexible and generally easier.  
-- **Eight Off:** 8 reserve cells with some pre-filled; **Kings-only** to empties in many rulesets; also **down by suit**.  
-- **Seahaven Towers:** 10 columns, 4 cells; typically **Kings-only** to empties-tight and tactical.
+- **[FreeCell Solitaire](freecell_solitaire.md)** ([Play Online](https://b6.games/solitaire/?game=freecell-freecell)): Same 8-column, 4-cell layout, but builds **down by alternating colors** (over 99.9% solvable).
+- **[FreeCell Two Decks](https://b6.games/solitaire/?game=freecell-twodecks):** Double-deck 104-card FreeCell for extended strategy sessions.
+- **[Eight Off Solitaire](eight_off_solitaire.md)** ([Play Online](https://b6.games/solitaire/?game=freecell-eightoff)): Same **down-by-suit** building rule with **8 reserve cells** (4 pre-filled) and Kings-only empty columns.
 
 ---
 
-## Why Play Baker’s Game Solitaire Online?
+## History & Fun Fact
 
-- ✅ **Free and instant** - quick to learn, deep to master  
-- 🧩 **Low luck, high logic** - all cards are visible from the start  
-- 📱 **Mobile & desktop friendly** - smooth drag-and-drop for in-suit packs  
-- 🏆 **Perfect for puzzle-minded players** seeking a step up from FreeCell
+Baker's Game is attributed to mathematician **C. L. Baker** and was popularized by Martin Gardner in _Scientific American_ in 1968. Ten years later, **Paul Alfille** relaxed Baker's Game's building rule from _same suit_ to _alternating colors_ — creating **FreeCell**, which went on to become one of the most famous card games in computer history.
 
----
-
-## Fun Fact 💡
-Switching the tableau rule from “alternating colors” (FreeCell) to **“same suit only”** (Baker’s Game) **dramatically** raises the difficulty-yet the board is still solvable through careful cell and space management.
+**Fun Fact:** Changing just **one rule** — building down by suit instead of alternating colors — drops the solvability rate from FreeCell's **99.9%+** down to roughly **75%**, turning every winning deal in Baker's Game into a deeply rewarding puzzle.
 
 ---
 
-### Related Games
+## Frequently Asked Questions
 
-- **FreeCell Solitaire**  
-- **Eight Off Solitaire**  
-- **Seahaven Towers**  
-- **Spider / Simple Simon**  
-- **Klondike Solitaire**
+### What is the difference between Baker's Game and FreeCell?
+
+Baker's Game and FreeCell have the exact same deal, 8 tableau columns, and 4 FreeCells. The only rule difference is that **Baker's Game builds tableau columns down by suit** (e.g., ♥7 on ♥8), whereas **FreeCell builds down by alternating colors** (e.g., red 7 on black 8).
+
+### What percentage of Baker's Game deals are winnable?
+
+Roughly **75%** of random Baker's Game deals are solvable with optimal play, making it significantly more challenging than standard FreeCell.
+
+### Can I play Baker's Game Solitaire free online?
+
+Yes. Play [Baker's Game Solitaire free online](https://b6.games/solitaire/?game=freecell-bakersgame) in your browser via Solitaire Kingdom, with unlimited Undo, Restart Deal, and mobile/desktop support.
 
 ---
 
-*Written by B6 Games - creators of the Free Solitaire Collection featuring Baker’s Game, FreeCell, Eight Off, Seahaven Towers, Spider, Klondike, and more!*
+## Related Solitaire Games
 
+- **[FreeCell Solitaire](freecell_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=freecell-freecell)
+- **[Eight Off Solitaire](eight_off_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=freecell-eightoff)
+- **[Spider Solitaire](spider_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-1)
+- **[Simple Simon Solitaire](simple_simon_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-simplesimon)
+- **[Klondike Solitaire](klondike_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=klondike-1)
+
+---
+
+_Part of **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) — play 18 classic solitaire card games free online on desktop, tablet, and mobile._

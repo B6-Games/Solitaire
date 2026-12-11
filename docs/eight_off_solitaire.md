@@ -1,123 +1,103 @@
-# 8️⃣ Eight Off Solitaire: Rules, History, and How to Play Online
+# Eight Off Solitaire — Rules, Strategy & Play Free Online
 
-## Overview
+**Eight Off Solitaire** is a strategic, suit-pure relative of **FreeCell** and **Baker's Game** featuring **eight reserve cells** ("eight off") and **same-suit tableau building**. You can play **Eight Off Solitaire free online** in **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) directly in your browser on desktop, tablet, or mobile with no download or registration required.
 
-**Eight Off Solitaire** is a strategic, skill-forward cousin of **FreeCell** and **Baker’s Game**.  
-Played with **one standard 52-card deck**, it features **eight reserve cells** (“eight off”) that you use to park cards while you organize the tableau.  
-The objective is to build the **four foundation piles** by suit from **Ace to King**.
+With all **52 cards dealt face up** from the start, Eight Off rewards clean suit organization, smart reserve-cell management, and careful timing of King placements.
 
-Compared with FreeCell, Eight Off is **more orderly** (you build the tableau **down by suit**, not alternating colors) and slightly tougher-making it perfect for players who like logic, planning, and clean suit stacks.  
-You can **play Eight Off Solitaire online for free** on desktop or mobile-no download required.
+## Play Eight Off Solitaire Free Online
 
----
-
-## Links
-- Web: https://b6.games/solitaire/
-- iOS: https://itunes.apple.com/app/apple-store/id979061864
-- Android: https://play.google.com/store/apps/details?id=games.b6.solitaire
+- **Web (Play Free Online):** https://b6.games/solitaire/?game=freecell-eightoff
+- **iOS (App Store):** https://itunes.apple.com/app/apple-store/id979061864?pt=117941871&ct=b6.games&mt=8
+- **Android (Google Play):** https://play.google.com/store/apps/details?id=com.ligeria.solitaire
+- **Full Collection:** [Solitaire Kingdom — All 18 Free Solitaire Games](../README.md)
 
 ---
 
-## History
+## Quick Facts
 
-Eight Off descends from classic patience games popularized in the **mid-20th century**, closely related to **Baker’s Game** (a known ancestor of FreeCell).  
-Its hallmark is the **larger reserve area** (eight cells vs. FreeCell’s four), with some cells often **pre-filled at the start**, shifting early-game tactics toward careful space management.  
-The game spread widely through **PC collections and mobile apps**, where its “all-skill, low-luck” feel won over puzzle-minded players.
-
----
-
-## Rules of Eight Off Solitaire
-
-### 🃏 Objective
-Move all cards to the **foundations**, building **Ace → King** in the same suit for each of the four suits.
+- **Deck:** 1 standard 52-card deck (all 52 cards visible from the start)
+- **Layout:** 8 tableau columns (6 cards each), 8 reserve cells (4 pre-filled, 4 empty), 4 foundation piles
+- **Building Rule:** Down in rank, **same suit** (e.g., ♠8 on ♠9)
+- **Empty Columns:** **Kings** (or in-suit sequences starting with a King) only
+- **Difficulty:** Moderate to Challenging — high skill, low luck
 
 ---
 
-### 🎴 Setup
-- Use **one 52-card deck**.
-- Deal the **tableau** into **eight columns**:
-  - **6 cards** per column **face up** (total 48 cards).
-- Place the remaining **4 cards** face up into **four of the eight reserve cells** (the other **4 cells start empty**).
-- Foundations start empty; Aces will be moved there as they appear.
+## How to Play Eight Off Solitaire (Rules)
 
-> **At a glance:** 8 tableau columns, **8 reserve cells** (4 filled, 4 empty), build to foundations by suit.
+### Objective
+Move all 52 cards to the **four foundation piles**, building upward by suit from **Ace to King** (**A → 2 → 3 → … → K**).
 
----
+### Setup
+- Deal **48 cards face up** into **eight tableau columns** of **6 cards** each.
+- Place the remaining **4 cards face up** into **four of the eight reserve cells**, leaving the other **four reserve cells empty**.
+- Leave **four empty foundation piles** for building Aces up to Kings by suit.
 
-### 🔁 Gameplay
+### Gameplay
+1. **Build Tableau Columns (Down by Suit):** Stack cards in **descending rank and the same suit** (for example, ♠8 on ♠9). You may move a single card or a valid same-suit descending sequence if enough reserve cells and empty columns are open.
+2. **Use the Eight Reserve Cells:** Each reserve cell holds **one card** temporarily. Use open cells to stage cards, expose buried Aces, and assemble longer in-suit runs.
+3. **Empty Columns (Kings Only):** Only a **King** (or a valid in-suit sequence starting with a King) may be moved into an empty tableau column.
+4. **Build Foundations:** Move **Aces** to the foundations as soon as they are exposed, then build upward in suit through **King**.
 
-1. **Tableau Building (By Suit)**
-   - Build **down in rank and same suit** (e.g., ♠8 on ♠9).
-   - You may move a **single card** or a **properly ordered in-suit sequence** if your empty cells/columns allow it (see Mobility).
+### Mobility Rule
+When moving a multi-card in-suit sequence, the maximum number of cards you can shift in one drag depends on your open temporary spaces:
 
-2. **Reserve Cells (“Eight Off”)**
-   - Each cell holds **one card**.
-   - Use cells as **temporary storage** to free and realign tableau cards.
-   - Try to keep some cells **open**; empty cells are your mobility engine.
+`Max movable cards = (empty reserve cells + 1) × 2^(empty tableau columns)`
 
-3. **Empty Columns**
-   - Only a **King** (or a **sequence starting with a King**) may be moved into an empty tableau column.
+Keeping reserve cells open gives you the flexibility to move larger suit stacks at once.
 
-4. **Foundations**
-   - Move **Aces** to foundations when available, then build up by suit to **King**.
+### Winning the Game
+You win when all four foundations are completed from **Ace to King** by suit.
 
 ---
 
-### ♻️ Mobility (How Many Cards Can You Move?)
-In most digital versions, you can move an **in-suit descending sequence** if you have enough temporary space to simulate moving it one card at a time.  
-A common approximation:
-Max movable cards ≈ (number of empty reserve cells + 1) × (number of empty columns + 1)
-Exact behavior can vary by app/site. If a long move isn’t allowed as a single drag, break it into smaller steps using reserve cells and empty columns.
+## Eight Off Solitaire Strategy Tips
 
----
-
-### 🏆 Winning the Game
-You win when **all four foundations** are completed **Ace → King**.  
-Because every card is visible and the rules are deterministic, outcomes hinge on **planning**, **cell management**, and **timing** your King moves.
-
----
-
-## 🧠 Strategy Tips for Eight Off
-
-- **Guard your empty cells.** Treat them as premium real estate—use them, then free them again.  
-- **Favor same-suit consolidation.** Mixed suits block sequence moves; keep suits pure whenever possible.  
-- **Create (and preserve) empty columns.** They dramatically increase how far you can reposition stacks—especially for moving Kings.  
-- **Surface Aces and low cards early.** Early foundation progress unlocks more legal placements.  
-- **Stage before you stack.** Temporarily park cards in reserve to assemble longer in-suit runs, then collapse efficiently.
+- **Clear the pre-filled reserve cells early:** Look for ways to move the four starting reserve cards onto the tableau or foundations so you maximize your open cells.
+- **Guard your empty cells:** Treat reserve cells as temporary staging space — fill them with a plan and reopen them as quickly as possible.
+- **Keep suits pure and consolidate:** Because Eight Off builds down by suit, joining matching suit runs early clears columns and makes supermoves easier.
+- **Plan around Kings:** Since only Kings can fill empty columns, avoid emptying a column unless you have a useful King ready to move there (especially one burying low cards).
+- **Surface Aces and 2s first:** Getting low cards onto the foundations early reduces clutter and opens more legal placements across the board.
 
 ---
 
 ## Variations & Close Relatives
 
-- **Baker’s Game:** Same “build down by suit,” but typically **4 cells** (not 8) and no pre-filled reserves—tighter from move one.  
-- **FreeCell:** **Build down by alternating colors**, 4 cells, any card to empty column—more flexible but more color-dependent.  
-- **Seahaven Towers:** Usually **10 columns of 5**, **4 cells**, and **Kings-only** into empty columns—tactical and compact.
+- **[FreeCell Solitaire](freecell_solitaire.md)** ([Play Online](https://b6.games/solitaire/?game=freecell-freecell)): 4 FreeCells, **alternating-color** tableau building, and any card allowed in empty columns.
+- **[Baker's Game](bakers_game_solitaire.md)** ([Play Online](https://b6.games/solitaire/?game=freecell-bakersgame)): Same **down-by-suit** building rule as Eight Off, but with only **4 FreeCells** and any card allowed in empty columns.
+- **Seahaven Towers:** A compact relative with 10 columns of 5 cards, 4 reserve cells, and Kings-only empty columns.
 
 ---
 
-## Why Play Eight Off Solitaire Online?
+## History & Fun Fact
 
-- ✅ **Free and instant** — great for quick, thoughtful sessions  
-- 🧩 **Skill-heavy** — all cards are face up; success comes from planning, not luck  
-- 📱 **Mobile & desktop friendly** — tap/drag to stage and stack  
-- 🏆 **Satisfying mastery curve** — the more you practice cell management, the higher your win rate
+Eight Off descends from mid-20th-century open-information patience games alongside **Baker's Game** — the family that directly inspired **FreeCell**. Its distinctive eight-cell reserve area (half pre-filled at deal) gave players a fresh strategic balance between **extra parking space** and **stricter same-suit, Kings-only rules**.
 
----
-
-## Fun Fact 💡
-Many consider Eight Off the “**suit-pure FreeCell**.” If you love the logic of FreeCell but crave **stricter, cleaner** suit play, Eight Off is your next obsession.
+**Fun Fact:** Many solitaire enthusiasts consider Eight Off the sweet spot between FreeCell and Baker's Game — stricter than FreeCell because of same-suit building, yet more forgiving than Baker's Game thanks to its eight reserve cells.
 
 ---
 
-### Related Games
+## Frequently Asked Questions
 
-- **Baker’s Game**  
-- **FreeCell Solitaire**  
-- **Seahaven Towers**  
-- **Spider / Simple Simon**  
-- **Klondike Solitaire**
+### How is Eight Off different from FreeCell?
+Eight Off has **8 reserve cells** (4 pre-filled at deal) instead of FreeCell's 4 empty cells, builds tableau columns **down by suit** instead of alternating colors, and restricts empty tableau columns to **Kings only**.
+
+### Is Eight Off Solitaire easier or harder than Baker's Game?
+Eight Off is generally slightly more forgiving than Baker's Game (roughly **85%+** of deals are solvable) because having **8 reserve cells** gives you much more room to untangle same-suit stacks, even with the Kings-only empty-column rule.
+
+### Can I play Eight Off Solitaire free online without downloading an app?
+Yes. Play [Eight Off Solitaire free online](https://b6.games/solitaire/?game=freecell-eightoff) in any desktop, tablet, or mobile browser via Solitaire Kingdom, with unlimited Undo, Restart Deal, and customizable card themes.
 
 ---
 
-*Written by B6 Games — creators of the Free Solitaire Collection featuring Eight Off, FreeCell, Baker’s Game, Spider, Klondike, Seahaven Towers, and more!*
+## Related Solitaire Games
 
+- **[FreeCell Solitaire](freecell_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=freecell-freecell)
+- **[Baker's Game Solitaire](bakers_game_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=freecell-bakersgame)
+- **[Spider Solitaire](spider_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-1)
+- **[Simple Simon Solitaire](simple_simon_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=spider-simplesimon)
+- **[Klondike Solitaire](klondike_solitaire.md)** — [Play Online](https://b6.games/solitaire/?game=klondike-1)
+
+---
+
+*Part of **[Solitaire Kingdom](../README.md)** by [B6 Games](https://b6.games/) — play 18 classic solitaire card games free online on desktop, tablet, and mobile.*
