@@ -1,6 +1,6 @@
 {
   "name": "@b6games/solitaire-games",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "B6 Solitaire games (deck, shuffle, basic deals).",
   "license": "MIT",
   "author": "B6 Games",
