@@ -1,6 +1,6 @@
 {
   "name": "@b6games/solitaire-games",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "B6 Solitaire games (deck, shuffle, basic deals).",
   "license": "MIT",
   "author": "B6 Games",
@@ -35,7 +35,18 @@
     "prepublishOnly": "npm run build && npm run test",
     "test": "node -e \"console.log('ok')\""
   },
-  "keywords": ["solitaire", "spider", "patience", "klondike", "freecell", "cards", "games", "pasjans", "pyramid", "scorpion"],
+  "keywords": [
+    "solitaire",
+    "spider",
+    "patience",
+    "klondike",
+    "freecell",
+    "cards",
+    "games",
+    "pasjans",
+    "pyramid",
+    "scorpion"
+  ],
   "engines": {
     "node": ">=18"
   },
